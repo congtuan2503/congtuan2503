@@ -48,7 +48,7 @@
 
 - [**homelab-setup-writeup**](https://github.com/congtuan2503/homelab-setup-writeup) — Documentation of a SOC homelab setup with Wazuh and two endpoints.
 - [**malware-analysis-homelab**](https://github.com/congtuan2503/malware-analysis-homelab) — Isolated Windows FLARE-VM and REMnux homelab with INetSim validation, troubleshooting notes, and screenshot evidence.
-- [**AutoSQLi**](https://github.com/congtuan2503/AutoSQLi) — Automated SQL injection exploitation tool.
+- [**esp32-wireless-ids**](https://github.com/congtuan2503/esp32-wireless-ids) — ESP32 Wireless Threat Detection & SOC Integration.
 
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1d4ed8,100:0d1117&height=100&section=footer" width="100%"/>
